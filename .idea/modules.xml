@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/special_day_reminder.iml" filepath="$PROJECT_DIR$/special_day_reminder.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/special_day_reminder_android.iml" filepath="$PROJECT_DIR$/android/special_day_reminder_android.iml" />
     </modules>
   </component>
 </project>
